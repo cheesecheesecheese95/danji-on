@@ -1,55 +1,55 @@
 {
-  "updated": "2026-12-13 21:54",
+  "updated": "2026-12-14 22:32",
   "source": "moviechart.co.kr",
   "movies": [
     {
       "rank": 1,
       "title": "극장판 짱구는 못말려: 기기괴괴! 나의 요괴 바캉스",
-      "rate": "1.10%",
+      "rate": "0.40%",
       "date": "2026.12.03",
       "poster": "https://admin.moviechart.co.kr/thumb?width=178&height=267&m_code=20268441&source=https://admin.moviechart.co.kr/assets/upload/movie/261124000958_9025.jpg"
     },
     {
       "rank": 2,
       "title": "폭설",
-      "rate": "0.80%",
+      "rate": "0.30%",
       "date": "2026.11.18",
       "poster": "https://admin.moviechart.co.kr/thumb?width=178&height=267&m_code=20247221&source=https://admin.moviechart.co.kr/assets/upload/movie/261104235732_8342.jpg"
     },
     {
       "rank": 3,
       "title": "극장판 치이카와: 인어 섬의 비밀",
-      "rate": "0.70%",
+      "rate": "0.20%",
       "date": "2026.09.30",
       "poster": "https://admin.moviechart.co.kr/thumb?width=178&height=267&m_code=20261807&source=https://admin.moviechart.co.kr/assets/upload/movie/260914070308_2424.jpg"
     },
     {
       "rank": 4,
       "title": "헥스: 마녀왕국",
-      "rate": "0.40%",
+      "rate": "0.10%",
       "date": "2026.11.25",
       "poster": "https://admin.moviechart.co.kr/thumb?width=178&height=267&m_code=20264608&source=https://admin.moviechart.co.kr/assets/upload/movie/261119003027_3405.jpg"
     },
     {
       "rank": 5,
-      "title": "아기상어 크리스마스 스페셜: 산타 선발 대회",
-      "rate": "0.40%",
-      "date": "2026.12.05",
-      "poster": "https://admin.moviechart.co.kr/thumb?width=178&height=267&m_code=20267848&source=https://admin.moviechart.co.kr/assets/upload/movie/261117004450_8537.jpg"
-    },
-    {
-      "rank": 6,
       "title": "인간 초거대 알고리즘: 더 무비",
-      "rate": "0.20%",
+      "rate": "0.10%",
       "date": "2026.11.25",
       "poster": "https://admin.moviechart.co.kr/thumb?width=178&height=267&m_code=20263866&source=https://admin.moviechart.co.kr/assets/upload/movie/261118000446_2031.jpg"
     },
     {
-      "rank": 7,
-      "title": "헝거게임 50번째 추첨의 날",
+      "rank": 6,
+      "title": "극장판 마법소녀 마도카☆마기카〈발푸르기스의 회천〉",
       "rate": "0.10%",
-      "date": "2026.11.18",
-      "poster": "https://admin.moviechart.co.kr/thumb?width=178&height=267&m_code=20267121&source=https://admin.moviechart.co.kr/assets/upload/movie/261123061718_1268.jpg"
+      "date": "2026.11.04",
+      "poster": "https://admin.moviechart.co.kr/thumb?width=178&height=267&m_code=20267412&source=https://admin.moviechart.co.kr/assets/upload/movie/261104000551_7011.jpg"
+    },
+    {
+      "rank": 7,
+      "title": "완벽한 집",
+      "rate": "0.10%",
+      "date": "2026.11.25",
+      "poster": "https://admin.moviechart.co.kr/thumb?width=178&height=267&m_code=20257409&source=https://admin.moviechart.co.kr/assets/upload/movie/261111002036_6078.jpg"
     },
     {
       "rank": 8,
@@ -60,17 +60,17 @@
     },
     {
       "rank": 9,
-      "title": "완벽한 집",
+      "title": "헝거게임 50번째 추첨의 날",
       "rate": "0.10%",
-      "date": "2026.11.25",
-      "poster": "https://admin.moviechart.co.kr/thumb?width=178&height=267&m_code=20257409&source=https://admin.moviechart.co.kr/assets/upload/movie/261111002036_6078.jpg"
+      "date": "2026.11.18",
+      "poster": "https://admin.moviechart.co.kr/thumb?width=178&height=267&m_code=20267121&source=https://admin.moviechart.co.kr/assets/upload/movie/261123061718_1268.jpg"
     },
     {
       "rank": 10,
-      "title": "극장판 마법소녀 마도카☆마기카〈발푸르기스의 회천〉",
-      "rate": "0.10%",
-      "date": "2026.11.04",
-      "poster": "https://admin.moviechart.co.kr/thumb?width=178&height=267&m_code=20267412&source=https://admin.moviechart.co.kr/assets/upload/movie/261104000551_7011.jpg"
+      "title": "행잉록에서의 소풍: 디렉터스 컷",
+      "rate": "0.00%",
+      "date": "2026.12.09",
+      "poster": "https://admin.moviechart.co.kr/thumb?width=178&height=267&m_code=20136511&source=https://admin.moviechart.co.kr/assets/upload/movie/261130011006_5600.jpg"
     }
   ]
 }
