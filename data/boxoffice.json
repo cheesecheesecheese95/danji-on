@@ -1,46 +1,46 @@
 {
-  "updated": "2026-12-17 14:27",
+  "updated": "2026-12-18 13:52",
   "source": "moviechart.co.kr",
   "movies": [
     {
       "rank": 1,
       "title": "어벤져스: 둠스데이",
-      "rate": "76.40%",
+      "rate": "74.30%",
       "date": "2026.12.16",
       "poster": "https://admin.moviechart.co.kr/thumb?width=178&height=267&m_code=20250808&source=https://admin.moviechart.co.kr/assets/upload/movie/261207003254_8030.jpg"
     },
     {
       "rank": 2,
       "title": "듄: 파트 3",
-      "rate": "19.90%",
+      "rate": "21.40%",
       "date": "2026.12.16",
       "poster": "https://admin.moviechart.co.kr/thumb?width=178&height=267&m_code=20262701&source=https://admin.moviechart.co.kr/assets/upload/movie/261126003139_4232.jpg"
     },
     {
       "rank": 3,
       "title": "극장판 짱구는 못말려: 기기괴괴! 나의 요괴 바캉스",
-      "rate": "0.40%",
+      "rate": "0.60%",
       "date": "2026.12.03",
       "poster": "https://admin.moviechart.co.kr/thumb?width=178&height=267&m_code=20268441&source=https://admin.moviechart.co.kr/assets/upload/movie/261124000958_9025.jpg"
     },
     {
       "rank": 4,
-      "title": "폭설",
-      "rate": "0.20%",
-      "date": "2026.11.18",
-      "poster": "https://admin.moviechart.co.kr/thumb?width=178&height=267&m_code=20247221&source=https://admin.moviechart.co.kr/assets/upload/movie/261104235732_8342.jpg"
-    },
-    {
-      "rank": 5,
       "title": "아기상어 크리스마스 스페셜: 산타 선발 대회",
       "rate": "0.20%",
       "date": "2026.12.05",
       "poster": "https://admin.moviechart.co.kr/thumb?width=178&height=267&m_code=20267848&source=https://admin.moviechart.co.kr/assets/upload/movie/261117004450_8537.jpg"
     },
     {
+      "rank": 5,
+      "title": "폭설",
+      "rate": "0.20%",
+      "date": "2026.11.18",
+      "poster": "https://admin.moviechart.co.kr/thumb?width=178&height=267&m_code=20247221&source=https://admin.moviechart.co.kr/assets/upload/movie/261104235732_8342.jpg"
+    },
+    {
       "rank": 6,
       "title": "헥스: 마녀왕국",
-      "rate": "0.10%",
+      "rate": "0.20%",
       "date": "2026.11.25",
       "poster": "https://admin.moviechart.co.kr/thumb?width=178&height=267&m_code=20264608&source=https://admin.moviechart.co.kr/assets/upload/movie/261119003027_3405.jpg"
     },
