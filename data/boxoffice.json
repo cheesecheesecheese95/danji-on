@@ -1,55 +1,55 @@
 {
-  "updated": "2026-12-20 13:32",
+  "updated": "2026-12-21 13:59",
   "source": "moviechart.co.kr",
   "movies": [
     {
       "rank": 1,
       "title": "어벤져스: 둠스데이",
-      "rate": "68.00%",
+      "rate": "62.70%",
       "date": "2026.12.16",
       "poster": "https://admin.moviechart.co.kr/thumb?width=178&height=267&m_code=20250808&source=https://admin.moviechart.co.kr/assets/upload/movie/261207003254_8030.jpg"
     },
     {
       "rank": 2,
       "title": "듄: 파트 3",
-      "rate": "24.50%",
+      "rate": "28.20%",
       "date": "2026.12.16",
       "poster": "https://admin.moviechart.co.kr/thumb?width=178&height=267&m_code=20262701&source=https://admin.moviechart.co.kr/assets/upload/movie/261126003139_4232.jpg"
     },
     {
       "rank": 3,
+      "title": "신병 더 무비: 군병원에 귀신이 산다",
+      "rate": "1.10%",
+      "date": "2026.12.30",
+      "poster": "https://admin.moviechart.co.kr/thumb?width=178&height=267&m_code=20267725&source=https://admin.moviechart.co.kr/assets/upload/movie/261207003904_1849.jpg"
+    },
+    {
+      "rank": 4,
       "title": "극장판 짱구는 못말려: 기기괴괴! 나의 요괴 바캉스",
-      "rate": "0.90%",
+      "rate": "0.70%",
       "date": "2026.12.03",
       "poster": "https://admin.moviechart.co.kr/thumb?width=178&height=267&m_code=20268441&source=https://admin.moviechart.co.kr/assets/upload/movie/261124000958_9025.jpg"
     },
     {
-      "rank": 4,
+      "rank": 5,
+      "title": "앵그리버드 3: 버드 아일랜드를 지켜라!",
+      "rate": "0.30%",
+      "date": "2026.12.24",
+      "poster": "https://admin.moviechart.co.kr/thumb?width=178&height=267&m_code=20264944&source=https://admin.moviechart.co.kr/assets/upload/movie/261207003437_8021.jpg"
+    },
+    {
+      "rank": 6,
       "title": "극장판 치이카와: 인어 섬의 비밀",
       "rate": "0.30%",
       "date": "2026.09.30",
       "poster": "https://admin.moviechart.co.kr/thumb?width=178&height=267&m_code=20261807&source=https://admin.moviechart.co.kr/assets/upload/movie/260914070308_2424.jpg"
     },
     {
-      "rank": 5,
-      "title": "아기상어 크리스마스 스페셜: 산타 선발 대회",
-      "rate": "0.30%",
-      "date": "2026.12.05",
-      "poster": "https://admin.moviechart.co.kr/thumb?width=178&height=267&m_code=20267848&source=https://admin.moviechart.co.kr/assets/upload/movie/261117004450_8537.jpg"
-    },
-    {
-      "rank": 6,
+      "rank": 7,
       "title": "폭설",
       "rate": "0.20%",
       "date": "2026.11.18",
       "poster": "https://admin.moviechart.co.kr/thumb?width=178&height=267&m_code=20247221&source=https://admin.moviechart.co.kr/assets/upload/movie/261104235732_8342.jpg"
-    },
-    {
-      "rank": 7,
-      "title": "헥스: 마녀왕국",
-      "rate": "0.20%",
-      "date": "2026.11.25",
-      "poster": "https://admin.moviechart.co.kr/thumb?width=178&height=267&m_code=20264608&source=https://admin.moviechart.co.kr/assets/upload/movie/261119003027_3405.jpg"
     },
     {
       "rank": 8,
@@ -60,17 +60,17 @@
     },
     {
       "rank": 9,
-      "title": "극장판 마법소녀 마도카☆마기카〈발푸르기스의 회천〉",
+      "title": "아기상어 크리스마스 스페셜: 산타 선발 대회",
       "rate": "0.10%",
-      "date": "2026.11.04",
-      "poster": "https://admin.moviechart.co.kr/thumb?width=178&height=267&m_code=20267412&source=https://admin.moviechart.co.kr/assets/upload/movie/261104000551_7011.jpg"
+      "date": "2026.12.05",
+      "poster": "https://admin.moviechart.co.kr/thumb?width=178&height=267&m_code=20267848&source=https://admin.moviechart.co.kr/assets/upload/movie/261117004450_8537.jpg"
     },
     {
       "rank": 10,
-      "title": "뉘른베르크",
+      "title": "헥스: 마녀왕국",
       "rate": "0.10%",
-      "date": "2026.12.02",
-      "poster": "https://admin.moviechart.co.kr/thumb?width=178&height=267&m_code=20267586&source=https://admin.moviechart.co.kr/assets/upload/movie/261130010459_8451.jpg"
+      "date": "2026.11.25",
+      "poster": "https://admin.moviechart.co.kr/thumb?width=178&height=267&m_code=20264608&source=https://admin.moviechart.co.kr/assets/upload/movie/261119003027_3405.jpg"
     }
   ]
 }
